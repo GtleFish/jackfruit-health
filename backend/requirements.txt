@@ -1,0 +1,13 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.20
+python-dotenv==1.0.1
+aiofiles==24.1.0
+
+# Local AI inference
+ultralytics
+Pillow
+numpy
+
+# PyTorch CUDA cho RTX 4060 (cài riêng, không dùng pip install thường):
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124

@@ -1,0 +1,1 @@
+{"message":"Could not load input image. Cause: Invalid base64 input: the image payload contains raw bytes instead of a base64-encoded string. Please base64-encode the image before sending."}
