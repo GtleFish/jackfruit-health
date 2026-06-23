@@ -10,7 +10,7 @@ Hệ thống AI phát hiện bệnh hại trên cây mít, gồm 3 thành phần
 
 | Class | Tên hiển thị |
 |---|---|
-| Jackfuit | Mít khoẻ |
+| Jackfruit | Mít khoẻ |
 | Rhizopus Rot | Thối trái |
 | red_rust | Gỉ sắt đỏ |
 | than_thu | Thán thư (Anthracnose) |
